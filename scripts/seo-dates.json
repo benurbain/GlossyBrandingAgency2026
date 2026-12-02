@@ -1,11 +1,11 @@
 {
   "index.html": {
-    "fingerprint": "cb08adea535b0d7ad1b3badc19382f0ce296374c4ae109e684e4e377e67464b4",
-    "lastmod": "2026-11-22"
+    "fingerprint": "ca0ed290ce350b8c23e75e17ae1b177ad27986d55c42f2e5777726e21a6ffb28",
+    "lastmod": "2026-12-02"
   },
   "nl/index.html": {
-    "fingerprint": "3da129fd2c8849c915758d66dd8f7a4f952bd3f7f47f953d6774c6097c41e114",
-    "lastmod": "2026-11-22"
+    "fingerprint": "c7d0fc3902c45c93d4311fef8199ce23525099aec3178701acd174898da4b0ba",
+    "lastmod": "2026-12-02"
   },
   "about.html": {
     "fingerprint": "8fc6126ec3cbdfe9789e6a4bd83bc152af876491cb2e55d623bba8784c66b587",
@@ -32,12 +32,12 @@
     "lastmod": "2026-11-07"
   },
   "news.html": {
-    "fingerprint": "09eebe2962d8d1fddac1e22bb0d88f2be01bbdefabb4772265d91f81c0d17a90",
-    "lastmod": "2026-11-22"
+    "fingerprint": "d17878c91179fbe76e97bed78df37109c869f8fd3fa90c1dc351076393f50f48",
+    "lastmod": "2026-12-02"
   },
   "nl/news.html": {
-    "fingerprint": "0aab35bb02b6475dbed04f2160afa4b3212cf1d5012ce5b0fd6f1cc02715c8a7",
-    "lastmod": "2026-11-22"
+    "fingerprint": "607484e3696b823939e8afbdd54d6c9a1e06e9a550d34bb874190b5038b88711",
+    "lastmod": "2026-12-02"
   },
   "contact.html": {
     "fingerprint": "3fa202f3f16a667470e9b08c5ea1057295fe556d2cc2d9a7769d81bfabe7faf7",
@@ -1025,6 +1025,18 @@
     "fingerprint": "0a03d386e31ad763e46267bef6b6ef1b993d7dfee1eb003b0c32db7374754649",
     "lastmod": "2026-11-22",
     "article_fingerprint": "3b3aab9f1820ee48b0c9e4110f93d9d816425d8af91fa086a52999c3805f290b",
+    "article_modified": null
+  },
+  "news/hermes-mac-mini.html": {
+    "fingerprint": "6717a1fc5850838768229ce6ef041329e9d28d794d3cd7c4a8e058c14a065560",
+    "lastmod": "2026-12-02",
+    "article_fingerprint": "00a622d8cb9fed69356b13fd0366f6da68c566acf75c0d9791863f8e70f63d27",
+    "article_modified": null
+  },
+  "nl/news/hermes-mac-mini.html": {
+    "fingerprint": "ab5efebead9035213f6d42e44c44bc3c59768e18dd536ee0ee731dd2eac77500",
+    "lastmod": "2026-12-02",
+    "article_fingerprint": "cc0f1f6ca863214f31a39caa0993b47ddc413aa1f0534cf192cf673954ded007",
     "article_modified": null
   }
 }

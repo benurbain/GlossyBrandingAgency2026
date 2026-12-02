@@ -422,7 +422,7 @@
   </url>
   <url>
     <loc>https://glossy.tv/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/"/>
@@ -582,6 +582,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news/old-tech-is-not-useless.html"/>
   </url>
   <url>
+    <loc>https://glossy.tv/news/hermes-mac-mini.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news/hermes-mac-mini.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/news/hermes-mac-mini.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news/hermes-mac-mini.html"/>
+  </url><url>
     <loc>https://glossy.tv/news/online-identity-for-febelhair</loc>
     <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news/online-identity-for-febelhair"/>
@@ -737,7 +743,7 @@
   </url>
   <url>
     <loc>https://glossy.tv/news</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news"/>
@@ -1164,7 +1170,7 @@
   </url>
   <url>
     <loc>https://glossy.tv/nl/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/"/>
@@ -1324,6 +1330,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news/old-tech-is-not-useless.html"/>
   </url>
   <url>
+    <loc>https://glossy.tv/nl/news/hermes-mac-mini.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news/hermes-mac-mini.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/news/hermes-mac-mini.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news/hermes-mac-mini.html"/>
+  </url><url>
     <loc>https://glossy.tv/nl/news/online-identity-for-febelhair</loc>
     <lastmod>2026-09-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news/online-identity-for-febelhair"/>
@@ -1479,7 +1491,7 @@
   </url>
   <url>
     <loc>https://glossy.tv/nl/news</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://glossy.tv/news"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://glossy.tv/nl/news"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://glossy.tv/news"/>
