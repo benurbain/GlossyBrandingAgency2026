@@ -1028,15 +1028,15 @@
     "article_modified": null
   },
   "news/hermes-mac-mini.html": {
-    "fingerprint": "5774f8e4802d2e6a277764c8e7bd6ea98293575dc840221c85faea13afe78dbb",
+    "fingerprint": "27385dd853f97017d66255707a63239a3cb4535557b1c6a1c512b37381019f9a",
     "lastmod": "2026-12-02",
-    "article_fingerprint": "d4a6d4f110fc1aa24cf3ee5f49e9d114097079f5713c144af61fb6ab41bd6ec9",
+    "article_fingerprint": "e19f95c40171854c7a10759b02fc7d0c864828830763ee295a084a5e1da735d6",
     "article_modified": "2026-12-02"
   },
   "nl/news/hermes-mac-mini.html": {
-    "fingerprint": "0079156bfe01f643dd081217be2b5c5dae0d5aa38854ddcd85b7f955eaa603ea",
+    "fingerprint": "bf8dafc5cedf3e66fd651419d438773cdf34ac465568e70c870db15797d06b45",
     "lastmod": "2026-12-02",
-    "article_fingerprint": "998173d01b35437261c6589f015482b7a1ac7ae9aef7077bb67ee113b2b7894a",
+    "article_fingerprint": "68b559826b6a3dac9fbd49bd4f8932cc2c9fc41e3f81367f7904278252e5cb14",
     "article_modified": "2026-12-02"
   }
 }
